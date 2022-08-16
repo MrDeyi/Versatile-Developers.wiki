@@ -1,0 +1,78 @@
+Welcome to the Versatile-Developers wiki!
+Wits Social 
+SDP – Versatile developers 
+Members 
+1.	Mosis Mdlalose - 2312052
+2.	Karabo Maila - 2332030
+3.	Mandilakhe Deyi - 2344461
+4.	Mila Mhlana -2162585
+5.	Faith Moraka Moruti - 2161969
+
+**Sprint Planning** 
+Apologies – None 
+
+User Stories ( Sprint 1)
+1.	Registration system
+2.	Login System 
+3.	password strength 
+4.	Two factor authentication 
+5.	Forgetting password 
+
+Ideas of the App: 
+Combination of WhatsApp and Instagram for wits community
+Tools – Firebase – backend 
+	React – Frontend 
+	Express.js – API 
+**Roles **
+Mandilakhe – frontend 
+Mosis - register and login password strength 
+Faith – two factor authentication and documentation
+Mila – forgetting password and documentation 
+Karabo – Frontend 
+
+Everyone to create their own branch, we will push to the main branch later when we are done.
+When working on a feature, create a component diagram for it.
+Our daily scrum will be an on GitHub, everyone will log what they did on that day 
+
+
+
+**DAILY SCRUM**
+
+17 August 2022
+
+18 August 2022
+
+19 August 2022
+
+22 August 2022
+
+23 August 2022
+
+24 August 2022
+
+25 August 2022
+
+26 August 2022
+
+29 August 2022
+
+30 August 2022
+
+31 August 2022
+
+01 September 2022
+
+02 September 2022
+
+03 September 2022
+
+
+Sprint Retrospective (03 September 2022)
+
+
+Backlog Refinement( 06 September 2022)
+
+
+
+
+
