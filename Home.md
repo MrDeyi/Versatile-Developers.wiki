@@ -23,6 +23,9 @@ Combination of WhatsApp and Instagram for wits community
 Tools – Firebase – backend 
 	React – Frontend 
 	Express.js – API 
+
+
+
 **Roles **
 Mandilakhe – frontend 
 Mosis - register and login password strength 
@@ -40,32 +43,111 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 
 17 August 2022
 
+Mandilakhe 
+Mosis 
+Mila 
+Karabo
+Faith
+
 18 August 2022
+Mandilakhe 
+Mosis 
+Mila 
+Karabo
+Faith
 
 19 August 2022
+Mandilakhe 
+Mosis 
+Mila 
+Karabo
+Faith
 
 22 August 2022
 
+Mandilakhe 
+Mosis 
+Mila 
+Karabo
+Faith
+
 23 August 2022
+Mandilakhe 
+Mosis 
+Mila 
+Karabo
+Faith
 
 24 August 2022
 
+Mandilakhe 
+Mosis 
+Mila 
+Karabo
+Faith
+
 25 August 2022
 
+Mandilakhe 
+Mosis 
+Mila 
+Karabo
+Faith
+
 26 August 2022
+Mandilakhe 
+Mosis 
+Mila 
+Karabo
+Faith
 
 29 August 2022
 
+Mandilakhe 
+Mosis 
+Mila 
+Karabo
+Faith
+
 30 August 2022
+
+Mandilakhe 
+Mosis 
+Mila 
+Karabo
+Faith
 
 31 August 2022
 
+Mandilakhe 
+Mosis 
+Mila 
+Karabo
+Faith
+
 01 September 2022
+
+Mandilakhe 
+Mosis 
+Mila 
+Karabo
+Faith
 
 02 September 2022
 
+Mandilakhe 
+Mosis 
+Mila 
+Karabo
+Faith
+
 03 September 2022
 
+Mandilakhe 
+Mosis 
+Mila 
+Karabo
+Faith
 
 Sprint Retrospective (03 September 2022)
 
