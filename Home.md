@@ -149,10 +149,10 @@ Mila
 Karabo
 Faith
 
-Sprint Retrospective (03 September 2022)
+**SPRINT RETROSPECTIVE** (03 September 2022)
 
 
-Backlog Refinement( 06 September 2022)
+**BACKLOG REFINEMENT**( 06 September 2022)
 
 
 
