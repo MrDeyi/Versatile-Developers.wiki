@@ -47,7 +47,7 @@ Mandilakhe
 Mosis 
 Mila 
 Karabo
-Faith
+Faith - Watched a youtube video on how to do the 2 factor verification
 
 18 August 2022
 Mandilakhe 
