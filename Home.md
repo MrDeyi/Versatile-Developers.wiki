@@ -45,7 +45,7 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 
 Mandilakhe 
 Mosis 
-Mila 
+Mila - Today I was setting up my environment and read a document on how best I can do my tasks. 
 Karabo
 Faith - Watched a youtube video on how to do the 2 factor verification
 
