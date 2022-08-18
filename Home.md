@@ -44,17 +44,17 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 17 August 2022
 
 Mandilakhe - setting up bootstrap and started to work.
-Mosis 
-Mila 
-Karabo
+Mosis -
+Mila - setting up my coding environment and getting ready to complete my tasks.
+Karabo -
 Faith - Watched a youtube video on how to do the 2 factor verification
 
 18 August 2022
-Mandilakhe 
-Mosis 
-Mila 
-Karabo
-Faith
+Mandilakhe -
+Mosis -
+Mila - Revisited the 4+1 architectural view model 
+Karabo -
+Faith -
 
 19 August 2022
 Mandilakhe 
