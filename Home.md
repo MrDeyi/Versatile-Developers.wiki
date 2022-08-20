@@ -46,21 +46,21 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 Mandilakhe - setting up bootstrap and started to work.
 Mosis -
 Mila - setting up my coding environment and getting ready to complete my tasks.
-Karabo -
+Karabo - No update
 Faith - Watched a youtube video on how to do the 2 factor verification
 
 18 August 2022
 Mandilakhe -
 Mosis -
 Mila - Revisited the 4+1 architectural view model 
-Karabo -
+Karabo - Created the project on Taiga
 Faith -
 
 19 August 2022
 Mandilakhe 
 Mosis 
 Mila 
-Karabo
+Karabo - working on the event component
 Faith
 
 22 August 2022
