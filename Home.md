@@ -43,111 +43,111 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 
 17 August 2022
 
-Mandilakhe - setting up bootstrap and started to work.
-Mosis -
-Mila - setting up my coding environment and getting ready to complete my tasks.
-Karabo - No update
-Faith - Watched a youtube video on how to do the 2 factor verification
+- Mandilakhe - setting up bootstrap and started to work.
+- Mosis -
+- Mila - setting up my coding environment and getting ready to complete my tasks.
+- Karabo - No update
+- Faith - Watched a youtube video on how to do the 2 factor verification
 
 18 August 2022
-Mandilakhe -
-Mosis -
-Mila - Revisited the 4+1 architectural view model 
-Karabo - Created the project on Taiga
-Faith -
+- Mandilakhe -
+- Mosis -
+- Mila - Revisited the 4+1 architectural view model 
+- Karabo - Created the project on Taiga
+- Faith -
 
 19 August 2022
-Mandilakhe 
-Mosis 
-Mila 
-Karabo - working on the event component
-Faith
+- Mandilakhe 
+- Mosis 
+- Mila 
+- Karabo - working on the event component
+- Faith
 
 22 August 2022
 
-Mandilakhe 
-Mosis 
-Mila 
-Karabo
-Faith
+- Mandilakhe 
+- Mosis 
+- Mila 
+- Karabo
+- Faith
 
 23 August 2022
-Mandilakhe 
-Mosis 
-Mila 
-Karabo
-Faith
+- Mandilakhe 
+- Mosis 
+- Mila 
+- Karabo
+- Faith
 
 24 August 2022
 
-Mandilakhe 
-Mosis 
-Mila 
-Karabo
-Faith
+- Mandilakhe 
+- Mosis 
+- Mila 
+- Karabo
+- Faith
 
 25 August 2022
 
-Mandilakhe 
-Mosis 
-Mila 
-Karabo
-Faith
+- Mandilakhe 
+- Mosis 
+- Mila 
+- Karabo
+- Faith
 
 26 August 2022
-Mandilakhe 
-Mosis 
-Mila 
-Karabo
-Faith
+
+- Mandilakhe 
+- Mosis 
+- Mila 
+- Karabo
+- Faith
 
 29 August 2022
 
-Mandilakhe 
-Mosis 
-Mila 
-Karabo
-Faith
+- Mandilakhe 
+- Mosis 
+- Mila 
+- Karabo
+- Faith
 
 30 August 2022
 
-Mandilakhe 
-Mosis 
-Mila 
-Karabo
-Faith
-
+- Mandilakhe 
+- Mosis 
+- Mila 
+- Karabo
+- Faith
 31 August 2022
 
-Mandilakhe 
-Mosis 
-Mila 
-Karabo
-Faith
+- Mandilakhe 
+- Mosis 
+- Mila 
+- Karabo
+- Faith
 
 01 September 2022
 
-Mandilakhe 
-Mosis 
-Mila 
-Karabo
-Faith
+- Mandilakhe 
+- Mosis 
+- Mila 
+- Karabo
+- Faith
 
 02 September 2022
 
-Mandilakhe 
-Mosis 
-Mila 
-Karabo
-Faith
+- Mandilakhe 
+- Mosis 
+- Mila 
+- Karabo
+- Faith
 
 03 September 2022
 
-Mandilakhe 
-Mosis 
-Mila 
-Karabo
-Faith
+- Mandilakhe 
+- Mosis 
+- Mila 
+- Karabo
+- Faith
 
 **SPRINT RETROSPECTIVE** (03 September 2022)
 
