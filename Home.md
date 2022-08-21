@@ -54,14 +54,14 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 - Mosis -
 - Mila - Revisited the 4+1 architectural view model 
 - Karabo - Created the project on Taiga
-- Faith -
+- Faith -No update
 
 19 August 2022
 - Mandilakhe 
 - Mosis 
 - Mila 
 - Karabo - working on the event component
-- Faith
+- Faith - No update 
 
 22 August 2022
 
