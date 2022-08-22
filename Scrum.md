@@ -69,7 +69,7 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 - Mosis 
 - Mila 
 - Karabo
-- Faith
+- Faith - started working on documentation. worked on a component diagram today.
 
 23 August 2022
 - Mandilakhe 
