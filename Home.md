@@ -1,6 +1,9 @@
-Welcome to t
+Welcome to the Versatile-Developers wiki!
+
+
+
 ![52b67716-d10e-4b60-940d-a8c99047a6d0-fococlipping-standard](https://user-images.githubusercontent.com/93807090/186477471-62c26da9-67f1-4de6-8db3-f1888d09a144.png)
-he Versatile-Developers wiki!
+
 
 
 
