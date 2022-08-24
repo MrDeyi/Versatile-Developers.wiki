@@ -1,6 +1,6 @@
 Welcome to the Versatile-Developers wiki!
-[
-                               ![image](https://user-images.githubusercontent.com/93807090/186476653-8395ff28-62cd-40e4-8fe8-35c640e92963.png)](file:///home/vmuser/Downloads/52b67716-d10e-4b60-940d-a8c99047a6d0-fococlipping-standard.png)
+
+[(file:///home/vmuser/Downloads/52b67716-d10e-4b60-940d-a8c99047a6d0-fococlipping-standard.png)](file:///home/vmuser/Downloads/52b67716-d10e-4b60-940d-a8c99047a6d0-fococlipping-standard.png)
 
 
  ___________________________* **INTRODUCTION**___________________________
