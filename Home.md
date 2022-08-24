@@ -9,7 +9,7 @@ Welcome to the Versatile-Developers wiki!
 
 
 
-# * **INTRODUCTION**
+#  **INTRODUCTION**
 
 
 
