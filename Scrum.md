@@ -82,9 +82,9 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 
 - Mandilakhe 
 - Mosis 
-- Mila 
+- Mila - working on User Acceptance Tests 
 - Karabo
-- Faith - continued with documentation . so far created the component, use case and deployment diagram.
+- Faith - continued with documentation. so far created the component, use case and deployment diagram.
 
 25 August 2022
 
