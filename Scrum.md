@@ -76,7 +76,7 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 - Mosis 
 - Mila 
 - Karabo
-- Faith
+- Faith - No Update 
 
 24 August 2022
 
@@ -84,7 +84,7 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 - Mosis 
 - Mila 
 - Karabo
-- Faith
+- Faith - continued with documentation . so far created the component, use case and deployment diagram.
 
 25 August 2022
 
