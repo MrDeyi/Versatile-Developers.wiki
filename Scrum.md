@@ -149,7 +149,8 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 - Karabo
 - Faith
 
-**SPRINT RETROSPECTIVE** (03 September 2022)
+**SPRINT RETROSPECTIVE** (30 August 2022)
+The password strength needs to be specified (e.g 6 ltters , 1 capital letter , 1 number , 1 symbol) 
 
 
 **BACKLOG REFINEMENT**( 06 September 2022)
