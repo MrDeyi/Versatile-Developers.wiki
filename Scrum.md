@@ -151,7 +151,11 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 
 **SPRINT RETROSPECTIVE** (30 August 2022)
 The password strength needs to be specified (e.g 6 ltters , 1 capital letter , 1 number , 1 symbol) 
-
+edit profile 
+implement the follow friends functionality
+chat 
+bus schedule
+stories
 
 **BACKLOG REFINEMENT**( 06 September 2022)
 
