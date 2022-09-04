@@ -44,21 +44,21 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 17 August 2022
 
 - Mandilakhe - setting up bootstrap and started to work.
-- Mosis -
+- Mosis - setting up the working environment
 - Mila - setting up my coding environment and getting ready to complete my tasks.
 - Karabo - No update
 - Faith - Watched a youtube video on how to do the 2 factor verification
 
 18 August 2022
 - Mandilakhe -
-- Mosis -
+- Mosis - setting up the backend tools for the project
 - Mila - Revisited the 4+1 architectural view model 
 - Karabo - Created the project on Taiga
 - Faith -No update
 
 19 August 2022
 - Mandilakhe 
-- Mosis 
+- Mosis - working on Log and SignUp in UI
 - Mila 
 - Karabo - working on the event component
 - Faith - No update 
@@ -66,14 +66,14 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 22 August 2022
 
 - Mandilakhe 
-- Mosis 
+- Mosis - - working on Log and SignUp database
 - Mila 
 - Karabo
 - Faith - started working on documentation. worked on a component diagram today.
 
 23 August 2022
 - Mandilakhe 
-- Mosis 
+- Mosis - No updates
 - Mila 
 - Karabo
 - Faith - No Update 
@@ -81,7 +81,7 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 24 August 2022
 
 - Mandilakhe 
-- Mosis 
+- Mosis - Fixing some backend bugs
 - Mila - working on User Acceptance Tests 
 - Karabo
 - Faith - continued with documentation. so far created the component, use case and deployment diagram.
@@ -89,7 +89,7 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 25 August 2022
 
 - Mandilakhe 
-- Mosis 
+- Mosis -No Updates
 - Mila 
 - Karabo
 - Faith
@@ -97,7 +97,7 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 26 August 2022
 
 - Mandilakhe 
-- Mosis 
+- Mosis - Working on Password Strength
 - Mila 
 - Karabo
 - Faith
@@ -105,7 +105,7 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 29 August 2022
 
 - Mandilakhe 
-- Mosis 
+- Mosis - No updates
 - Mila 
 - Karabo
 - Faith
@@ -113,14 +113,14 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 30 August 2022
 
 - Mandilakhe 
-- Mosis 
+- Mosis - Integrating my code and everythingeverything
 - Mila 
 - Karabo
 - Faith
 31 August 2022
 
 - Mandilakhe 
-- Mosis 
+- Mosis -Testing components
 - Mila 
 - Karabo
 - Faith
@@ -128,7 +128,7 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 01 September 2022
 
 - Mandilakhe 
-- Mosis 
+- Mosis - Still on  testing components
 - Mila 
 - Karabo
 - Faith
@@ -136,7 +136,7 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 02 September 2022
 
 - Mandilakhe 
-- Mosis 
+- Mosis -No updates
 - Mila 
 - Karabo
 - Faith
@@ -144,7 +144,7 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 03 September 2022
 
 - Mandilakhe 
-- Mosis 
+- Mosis -No updates
 - Mila 
 - Karabo
 - Faith
