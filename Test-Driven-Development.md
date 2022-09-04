@@ -1,6 +1,8 @@
-![user stories](https://user-images.githubusercontent.com/48403092/186621374-917d0a7d-fc7b-4c5e-bc96-1f6c124ebf5a.png)
 
-![User Acceptance test](https://user-images.githubusercontent.com/48403092/186621532-ddd83a78-f0ce-40aa-bf22-38f5b9e0116e.png)
+![user stories 2](https://user-images.githubusercontent.com/48403092/188337622-cf91afa1-26a0-4c51-99a5-a8e3016bb4a1.png)
 
-![User Acceptance results ](https://user-images.githubusercontent.com/48403092/186621583-bb8593e7-d7bb-4aef-a2df-df9dac44197f.png)
+![User Acceptance test 2](https://user-images.githubusercontent.com/48403092/188337633-4d71d22d-cef3-4613-a400-84da7cbdb910.png)
+
+![User Acceptance results 2](https://user-images.githubusercontent.com/48403092/188337639-ea933b11-84b5-4297-a66b-13f38913cebd.png)
+
 
