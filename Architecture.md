@@ -10,6 +10,10 @@ Use Case Diagram
 
 ![Use Case Diagram 2](https://user-images.githubusercontent.com/48403092/188409766-2cb9f7d5-9835-46e4-b9f6-e5a9e053c828.png)
 
+Activity Diagram
+
+![Activity diagram](https://user-images.githubusercontent.com/48403092/188420801-8e686d7e-ac95-4f74-986f-847242dcb460.png)
+
 
 
 
