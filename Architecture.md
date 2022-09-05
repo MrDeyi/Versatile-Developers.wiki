@@ -2,12 +2,14 @@
 
 State Diagram
 
-![State Diagram](https://user-images.githubusercontent.com/48403092/187318839-03a8751a-fc4e-4cad-a596-dfaf5aa7397d.png)
+![State Diagram 2](https://user-images.githubusercontent.com/48403092/188409719-0a1af573-6644-4f35-8e02-72518ca9d1c1.png)
+
 
 
 Use Case Diagram
 
-![Use Case Diagram](https://user-images.githubusercontent.com/48403092/187318868-92bcb238-3f53-4b4b-be16-053dc8cb682e.png)
+![Use Case Diagram 2](https://user-images.githubusercontent.com/48403092/188409766-2cb9f7d5-9835-46e4-b9f6-e5a9e053c828.png)
+
 
 
 
