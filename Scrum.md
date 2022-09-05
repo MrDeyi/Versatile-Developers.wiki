@@ -59,7 +59,7 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 19 August 2022
 - Mandilakhe 
 - Mosis - working on Log and SignUp in UI
-- Mila 
+- Mila  - No update
 - Karabo - working on the event component
 - Faith - No update 
 
@@ -67,14 +67,14 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 
 - Mandilakhe 
 - Mosis - - working on Log and SignUp database
-- Mila 
+- Mila  - Worked on Test Driven Development 
 - Karabo
 - Faith - started working on documentation. worked on a component diagram today.
 
 23 August 2022
 - Mandilakhe 
 - Mosis - No updates
-- Mila 
+- Mila  - continued working on Test Driven Development 
 - Karabo
 - Faith - No Update 
 
@@ -90,7 +90,7 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 
 - Mandilakhe 
 - Mosis -No Updates
-- Mila 
+- Mila  - No Update
 - Karabo
 - Faith
 
@@ -98,7 +98,7 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 
 - Mandilakhe 
 - Mosis - Working on Password Strength
-- Mila 
+- Mila - Worked on State Machine diagram
 - Karabo
 - Faith
 
@@ -106,7 +106,7 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 
 - Mandilakhe 
 - Mosis - No updates
-- Mila 
+- Mila - worked on Use Case Diagram
 - Karabo
 - Faith
 
@@ -114,14 +114,14 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 
 - Mandilakhe 
 - Mosis - Integrating my code and everythingeverything
-- Mila 
+- Mila - Started working on Component and Activity diagrams
 - Karabo
 - Faith
 31 August 2022
 
 - Mandilakhe 
 - Mosis -Testing components
-- Mila 
+- Mila - Continued working on Activity diagram
 - Karabo
 - Faith
 
@@ -129,7 +129,7 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 
 - Mandilakhe 
 - Mosis - Still on  testing components
-- Mila 
+- Mila - no update
 - Karabo
 - Faith
 
@@ -137,7 +137,7 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 
 - Mandilakhe 
 - Mosis -No updates
-- Mila 
+- Mila -No update
 - Karabo
 - Faith
 
@@ -145,7 +145,7 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 
 - Mandilakhe 
 - Mosis -No updates
-- Mila 
+- Mila - Wrapping up Architectural design
 - Karabo
 - Faith
 
