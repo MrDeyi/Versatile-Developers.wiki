@@ -193,17 +193,22 @@ We must have high level architecture diagrams
 - Faith - Compiled the 5 scrum meetings and made sure everything is there for marking 
 
 
-# **Sprint Retrospective** (30 August 2022)
+# **Sprint Review** (30 August 2022)
 
-The password strength needs to be specified (e.g 6 ltters , 1 capital letter , 1 number , 1 symbol) 
-edit profile 
-implement the follow friends functionality
-chat 
-bus schedule
-stories
+we met with the client to review this sprint. He was happy with the implementation of the user stories for this sprint. He was a bit disappointed  with the way we were checking password strength and advised we specify the requirements to the user(e.g 6 letters , 1 capital letter , 1 number , 1 symbol). He also advised we fix our 2-step verification user story. He also advised we finish with all these before marking next week. 
 
-**BACKLOG REFINEMENT**( 06 September 2022)
+He Reccommended that we implement the following user stories for the next sprint:
 
+* User must be able to edit their profile 
+* implement the follow friends functionality
+* implement the chat functionality 
+* bus schedule
+* stories must be working 
+
+
+# **Sprint Retrospective**( 07 September 2022)
+
+So far we are doing well and working well as a team . One thing we want to do well is to alert each other when we have pushed and push as soon as we are done working on components .And also pull each time we start working to avoid conflicts and non-consistency.
 
 
 
