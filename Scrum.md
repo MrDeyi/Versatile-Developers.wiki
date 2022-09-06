@@ -8,7 +8,8 @@ Members
 4.	Mila Mhlana -2162585
 5.	Faith Moraka Moruti - 2161969
 
-**Sprint Planning** 
+# **Sprint Planning** 
+
 Apologies – None 
 
 we met with the client on 16 august . The client gave us an opportunity to come up with our own ideas for the app . But it must still be a social app . And he gave us the user stories that we need to implement by the end of sprint1. 
@@ -27,11 +28,27 @@ The third component is the Stories: Users must be able to see their friends stor
 The fourth component is the feed: the feed will be the center piece of the landing page .The feed will consist of the posts by other users. this will include events and news around campus. Any user can post to the feed.
 The fifth component is the Live videos : Random live videos will be on this component.Your friends live videos will be a priority but most of the time you will see a random live video. 
   
-Tools – Firebase – backend 
-	React – Frontend 
-	Express.js – API 
+**Tools **
+ Firebase – backend 
+
+React – Frontend 
+
+Express.js – API 
+
+Circle CI - coverage 
+
+Taiga - Requirements analysis
+
+Github
+
+Everyone to create their own branch, we will push to the main branch later when we are done.
+When working on a feature, create a component diagram for it.
+Our daily scrum will be an on GitHub, everyone will log what they did on that day 
 
 
+
+
+# **Sprint Backlog**
 
 **Roles **
 Mandilakhe – frontend 
@@ -40,9 +57,13 @@ Faith – two factor authentication and documentation
 Mila – forgetting password and documentation 
 Karabo – Frontend 
 
-Everyone to create their own branch, we will push to the main branch later when we are done.
-When working on a feature, create a component diagram for it.
-Our daily scrum will be an on GitHub, everyone will log what they did on that day 
+The user must be able to create an account(Register)
+The user must verify their email when they register
+The user must create a strong password as per requirements
+The user must be able to reset password when they have forgotten it
+The user must prove that they own account by doing the 2-step  authentication
+
+
 
 
 
@@ -75,14 +96,14 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 - Mandilakhe 
 - Mosis - - working on Log and SignUp database
 - Mila  - Worked on Test Driven Development 
-- Karabo -  working on the event component
+- Karabo
 - Faith - started working on documentation. worked on a component diagram today.
 
 23 August 2022
 - Mandilakhe 
 - Mosis - No updates
 - Mila  - continued working on Test Driven Development 
-- Karabo  working on the event component
+- Karabo
 - Faith - No Update 
 
 24 August 2022
@@ -90,7 +111,7 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 - Mandilakhe 
 - Mosis - Fixing some backend bugs
 - Mila - working on User Acceptance Tests 
-- Karabo - No updates
+- Karabo
 - Faith - continued with documentation. so far created the component, use case and deployment diagram.
 
 25 August 2022
@@ -98,7 +119,7 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 - Mandilakhe 
 - Mosis -No Updates
 - Mila  - No Update
-- Karabo - working on the event component
+- Karabo
 - Faith
 
 26 August 2022
@@ -106,7 +127,7 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 - Mandilakhe 
 - Mosis - Working on Password Strength
 - Mila - Worked on State Machine diagram
-- Karabo - done with the event component and pushed my code to the repo
+- Karabo
 - Faith
 
 29 August 2022
@@ -114,7 +135,7 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 - Mandilakhe 
 - Mosis - No updates
 - Mila - worked on Use Case Diagram
-- Karabo - writing tests
+- Karabo
 - Faith
 
 30 August 2022
@@ -122,14 +143,14 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 - Mandilakhe 
 - Mosis - Integrating my code and everythingeverything
 - Mila - Started working on Component and Activity diagrams
-- Karabo - no update
+- Karabo
 - Faith
 31 August 2022
 
 - Mandilakhe 
 - Mosis -Testing components
 - Mila - Continued working on Activity diagram
-- Karabo - no update
+- Karabo
 - Faith
 
 01 September 2022
@@ -137,7 +158,7 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 - Mandilakhe 
 - Mosis - Still on  testing components
 - Mila - no update
-- Karabo - no update
+- Karabo
 - Faith
 
 02 September 2022
@@ -145,7 +166,7 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 - Mandilakhe 
 - Mosis -No updates
 - Mila -No update
-- Karabo - writing tests
+- Karabo
 - Faith
 
 03 September 2022
@@ -153,11 +174,11 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 - Mandilakhe 
 - Mosis -No updates
 - Mila - Wrapping up Architectural design
-- Karabo - writing tests
+- Karabo
 - Faith
 
 **SPRINT RETROSPECTIVE** (30 August 2022)
-The password strength needs to be specified (e.g. 6 letters , 1 capital letter , 1 number , 1 symbol) 
+The password strength needs to be specified (e.g 6 ltters , 1 capital letter , 1 number , 1 symbol) 
 edit profile 
 implement the follow friends functionality
 chat 
