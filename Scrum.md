@@ -19,9 +19,14 @@ User Stories ( Sprint 1)
 4.	Two factor authentication 
 5.	Forgetting password 
 
-Ideas of the App: 
+Ideas for the App: 
+
 Combination of Whatsapp and Instagram for wits community. For our app we going to have % main components in the landing page . The first component is the chat : users must be able to search for friends, follow them and start chatting with them .
-The second component is the Groups : user must be able to search available groups and join the group of their choice. the group they joine 
+The second component is the Groups : user must be able to search available groups and join the group of their choice.The groups they joined will be shown at the top of the chats in the landing page. 
+The third component is the Stories: Users must be able to see their friends stories preceded by their own story . This will be at middle top of the landing page. The users may also send 30s stories for their friends. the stories will be valid for 24 hours.
+The fourth component is the feed: the feed will be the center piece of the landing page .The feed will consist of the posts by other users. this will include events and news around campus. Any user can post to the feed.
+The fifth component is the Live videos : Random live videos will be on this component.Your friends live videos will be a priority but most of the time you will see a random live video. 
+  
 Tools – Firebase – backend 
 	React – Frontend 
 	Express.js – API 
