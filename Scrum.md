@@ -1,4 +1,4 @@
-Welcome to the Versatile-Developers wiki!
+****Welcome to the Versatile-Developers wiki!
 Wits Social 
 SDP – Versatile developers 
 Members 
@@ -52,22 +52,32 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 
 **Roles **
 Mandilakhe – frontend 
+
 Mosis - register and login password strength 
+
 Faith – two factor authentication and documentation
+
 Mila – forgetting password and documentation 
+
 Karabo – Frontend 
 
 The user must be able to create an account(Register)
+
 The user must verify their email when they register
+
 The user must create a strong password as per requirements
+
 The user must be able to reset password when they have forgotten it
+
 The user must prove that they own account by doing the 2-step  authentication
 
+We must have high level architecture diagrams 
 
 
 
 
-**DAILY SCRUM**
+
+# **DAILY SCRUM**
 
 17 August 2022
 
@@ -78,6 +88,7 @@ The user must prove that they own account by doing the 2-step  authentication
 - Faith - Watched a youtube video on how to do the 2 factor verification
 
 18 August 2022
+
 - Mandilakhe -
 - Mosis - setting up the backend tools for the project
 - Mila - Revisited the 4+1 architectural view model 
@@ -85,6 +96,7 @@ The user must prove that they own account by doing the 2-step  authentication
 - Faith -No update
 
 19 August 2022
+
 - Mandilakhe 
 - Mosis - working on Log and SignUp in UI
 - Mila  - No update
@@ -100,6 +112,7 @@ The user must prove that they own account by doing the 2-step  authentication
 - Faith - started working on documentation. worked on a component diagram today.
 
 23 August 2022
+
 - Mandilakhe 
 - Mosis - No updates
 - Mila  - continued working on Test Driven Development 
