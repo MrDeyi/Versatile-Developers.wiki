@@ -79,7 +79,7 @@ We must have high level architecture diagrams
 
 
 
-# **DAILY SCRUM**
+# **Daily Scrum**
 
 17 August 2022
 
@@ -192,7 +192,9 @@ We must have high level architecture diagrams
 - Karabo -
 - Faith - Compiled the 5 scrum meetings and made sure everything is there for marking 
 
-**SPRINT RETROSPECTIVE** (30 August 2022)
+
+# **Sprint Retrospective** (30 August 2022)
+
 The password strength needs to be specified (e.g 6 ltters , 1 capital letter , 1 number , 1 symbol) 
 edit profile 
 implement the follow friends functionality
