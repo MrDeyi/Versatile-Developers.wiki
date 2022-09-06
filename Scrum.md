@@ -90,7 +90,7 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 - Mandilakhe 
 - Mosis - Fixing some backend bugs
 - Mila - working on User Acceptance Tests 
-- Karabo
+- Karabo - No updates
 - Faith - continued with documentation. so far created the component, use case and deployment diagram.
 
 25 August 2022
@@ -157,7 +157,7 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 - Faith
 
 **SPRINT RETROSPECTIVE** (30 August 2022)
-The password strength needs to be specified (e.g 6 ltters , 1 capital letter , 1 number , 1 symbol) 
+The password strength needs to be specified (e.g. 6 letters , 1 capital letter , 1 number , 1 symbol) 
 edit profile 
 implement the follow friends functionality
 chat 
