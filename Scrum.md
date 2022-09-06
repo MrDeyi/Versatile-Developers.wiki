@@ -75,14 +75,14 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 - Mandilakhe 
 - Mosis - - working on Log and SignUp database
 - Mila  - Worked on Test Driven Development 
-- Karabo
+- Karabo -  working on the event component
 - Faith - started working on documentation. worked on a component diagram today.
 
 23 August 2022
 - Mandilakhe 
 - Mosis - No updates
 - Mila  - continued working on Test Driven Development 
-- Karabo
+- Karabo  working on the event component
 - Faith - No Update 
 
 24 August 2022
@@ -98,7 +98,7 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 - Mandilakhe 
 - Mosis -No Updates
 - Mila  - No Update
-- Karabo
+- Karabo - working on the event component
 - Faith
 
 26 August 2022
@@ -106,7 +106,7 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 - Mandilakhe 
 - Mosis - Working on Password Strength
 - Mila - Worked on State Machine diagram
-- Karabo
+- Karabo - done with the event component and pushed my code to the repo
 - Faith
 
 29 August 2022
@@ -114,7 +114,7 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 - Mandilakhe 
 - Mosis - No updates
 - Mila - worked on Use Case Diagram
-- Karabo
+- Karabo - writing tests
 - Faith
 
 30 August 2022
@@ -122,14 +122,14 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 - Mandilakhe 
 - Mosis - Integrating my code and everythingeverything
 - Mila - Started working on Component and Activity diagrams
-- Karabo
+- Karabo - no update
 - Faith
 31 August 2022
 
 - Mandilakhe 
 - Mosis -Testing components
 - Mila - Continued working on Activity diagram
-- Karabo
+- Karabo - no update
 - Faith
 
 01 September 2022
@@ -137,7 +137,7 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 - Mandilakhe 
 - Mosis - Still on  testing components
 - Mila - no update
-- Karabo
+- Karabo - no update
 - Faith
 
 02 September 2022
@@ -145,7 +145,7 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 - Mandilakhe 
 - Mosis -No updates
 - Mila -No update
-- Karabo
+- Karabo - writing tests
 - Faith
 
 03 September 2022
@@ -153,7 +153,7 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 - Mandilakhe 
 - Mosis -No updates
 - Mila - Wrapping up Architectural design
-- Karabo
+- Karabo - writing tests
 - Faith
 
 **SPRINT RETROSPECTIVE** (30 August 2022)
