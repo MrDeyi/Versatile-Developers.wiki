@@ -11,6 +11,7 @@ Members
 **Sprint Planning** 
 Apologies – None 
 
+we met with the client on 16 august . The client gave us an opportunity to come up with our own ideas for the app . But it must still be a social app . And he gave us the user stories that we need to implement by the end of sprint1. 
 User Stories ( Sprint 1)
 1.	Registration system
 2.	Login System 
@@ -19,7 +20,8 @@ User Stories ( Sprint 1)
 5.	Forgetting password 
 
 Ideas of the App: 
-Combination of WhatsApp and Instagram for wits community
+Combination of Whatsapp and Instagram for wits community. For our app we going to have % main components in the landing page . The first component is the chat : users must be able to search for friends, follow them and start chatting with them .
+The second component is the Groups : user must be able to search available groups and join the group of their choice. the group they joine 
 Tools – Firebase – backend 
 	React – Frontend 
 	Express.js – API 
