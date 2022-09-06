@@ -91,7 +91,7 @@ We must have high level architecture diagrams
 
 18 August 2022
 
-- Mandilakhe -
+- Mandilakhe -working on the the left Panel & search bar. 
 - Mosis - setting up the backend tools for the project
 - Mila - Revisited the 4+1 architectural view model 
 - Karabo - Created the project on Taiga
@@ -99,7 +99,7 @@ We must have high level architecture diagrams
 
 19 August 2022
 
-- Mandilakhe 
+- Mandilakhe - working on the the Middle Panel
 - Mosis - working on Log and SignUp in UI
 - Mila  - No update
 - Karabo - working on the event component
@@ -107,7 +107,7 @@ We must have high level architecture diagrams
 
 22 August 2022
 
-- Mandilakhe 
+- Mandilakhe -working on the the Middle Panel navigation bar
 - Mosis - - working on Log and SignUp database
 - Mila  - Worked on Test Driven Development 
 - Karabo
@@ -115,7 +115,7 @@ We must have high level architecture diagrams
 
 23 August 2022
 
-- Mandilakhe 
+- Mandilakhe- working on statuses bar on the middle panel.
 - Mosis - No updates
 - Mila  - continued working on Test Driven Development 
 - Karabo
@@ -123,7 +123,7 @@ We must have high level architecture diagrams
 
 24 August 2022
 
-- Mandilakhe 
+- Mandilakhe -connecting event component to the middle panel. 
 - Mosis - Fixing some backend bugs
 - Mila - working on User Acceptance Tests 
 - Karabo
@@ -131,7 +131,7 @@ We must have high level architecture diagrams
 
 25 August 2022
 
-- Mandilakhe 
+- Mandilakhe - setting up the left panel. 
 - Mosis -No Updates
 - Mila  - No Update
 - Karabo
@@ -139,7 +139,7 @@ We must have high level architecture diagrams
 
 26 August 2022
 
-- Mandilakhe 
+- Mandilakhe - no updates .
 - Mosis - Working on Password Strength
 - Mila - Worked on State Machine diagram
 - Karabo
@@ -147,7 +147,7 @@ We must have high level architecture diagrams
 
 29 August 2022
 
-- Mandilakhe 
+- Mandilakhe- working on testing.
 - Mosis - No updates
 - Mila - worked on Use Case Diagram
 - Karabo
@@ -155,14 +155,14 @@ We must have high level architecture diagrams
 
 30 August 2022
 
-- Mandilakhe 
+- Mandilakhe -no updates.
 - Mosis - Integrating my code and everything everything
 - Mila - Started working on Component and Activity diagrams
 - Karabo
 - Faith No updates 
 31 August 2022
 
-- Mandilakhe 
+- Mandilakhe -no updates.
 - Mosis -Testing components
 - Mila - Continued working on Activity diagram
 - Karabo
@@ -170,7 +170,7 @@ We must have high level architecture diagrams
 
 01 September 2022
 
-- Mandilakhe 
+- Mandilakhe -no updates.
 - Mosis - Still on  testing components
 - Mila - no update
 - Karabo
@@ -178,7 +178,7 @@ We must have high level architecture diagrams
 
 02 September 2022
 
-- Mandilakhe 
+- Mandilakhe - more testing.
 - Mosis -No updates
 - Mila -No update
 - Karabo
@@ -186,7 +186,7 @@ We must have high level architecture diagrams
 
 04 September 2022
 
-- Mandilakhe 
+- Mandilakhe - no updates.
 - Mosis -No updates
 - Mila - Wrapping up Architectural design
 - Karabo -
