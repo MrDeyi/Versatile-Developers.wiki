@@ -28,7 +28,8 @@ The third component is the Stories: Users must be able to see their friends stor
 The fourth component is the feed: the feed will be the center piece of the landing page .The feed will consist of the posts by other users. this will include events and news around campus. Any user can post to the feed.
 The fifth component is the Live videos : Random live videos will be on this component.Your friends live videos will be a priority but most of the time you will see a random live video. 
   
-**Tools **
+**TOOLS**
+
  Firebase – backend 
 
 React – Frontend 
@@ -51,6 +52,7 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 # **Sprint Backlog**
 
 **Roles **
+
 Mandilakhe – frontend 
 
 Mosis - register and login password strength 
@@ -133,7 +135,7 @@ We must have high level architecture diagrams
 - Mosis -No Updates
 - Mila  - No Update
 - Karabo
-- Faith
+- Faith - Nop updates
 
 26 August 2022
 
@@ -141,7 +143,7 @@ We must have high level architecture diagrams
 - Mosis - Working on Password Strength
 - Mila - Worked on State Machine diagram
 - Karabo
-- Faith
+- Faith - No updates
 
 29 August 2022
 
@@ -149,22 +151,22 @@ We must have high level architecture diagrams
 - Mosis - No updates
 - Mila - worked on Use Case Diagram
 - Karabo
-- Faith
+- Faith - no updates
 
 30 August 2022
 
 - Mandilakhe 
-- Mosis - Integrating my code and everythingeverything
+- Mosis - Integrating my code and everything everything
 - Mila - Started working on Component and Activity diagrams
 - Karabo
-- Faith
+- Faith No updates 
 31 August 2022
 
 - Mandilakhe 
 - Mosis -Testing components
 - Mila - Continued working on Activity diagram
 - Karabo
-- Faith
+- Faith - no updates
 
 01 September 2022
 
@@ -172,7 +174,7 @@ We must have high level architecture diagrams
 - Mosis - Still on  testing components
 - Mila - no update
 - Karabo
-- Faith
+- Faith - No updates
 
 02 September 2022
 
@@ -180,15 +182,15 @@ We must have high level architecture diagrams
 - Mosis -No updates
 - Mila -No update
 - Karabo
-- Faith
+- Faith - No updates 
 
-03 September 2022
+04 September 2022
 
 - Mandilakhe 
 - Mosis -No updates
 - Mila - Wrapping up Architectural design
-- Karabo
-- Faith
+- Karabo -
+- Faith - Compiled the 5 scrum meetings and made sure everything is there for marking 
 
 **SPRINT RETROSPECTIVE** (30 August 2022)
 The password strength needs to be specified (e.g 6 ltters , 1 capital letter , 1 number , 1 symbol) 
