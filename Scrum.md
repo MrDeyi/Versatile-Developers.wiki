@@ -49,7 +49,7 @@ Our daily scrum will be an on GitHub, everyone will log what they did on that da
 
 
 
-# **Sprint Backlog**
+# **Backlog Refinement**
 
 **Roles **
 
