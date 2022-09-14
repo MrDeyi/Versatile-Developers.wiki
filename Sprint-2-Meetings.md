@@ -6,7 +6,7 @@
 4.     Mila Mhlana -2162585
 5.     Faith Moraka Moruti - 2161969
 
-## ** Sprint Planning** 
+##  Sprint Planning
 Date: 07 September 
 Apologies – None
 
@@ -53,7 +53,7 @@ Sprint 2 User Stories :
 Karabo shared a repo we can use to learn how to do tests.
 
 
-## ** Daily Scrum**
+## Daily Scrum
 
 **08 september **
 
