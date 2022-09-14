@@ -67,7 +67,7 @@ Mila:
 
 Faith: No update yet , I am preparing for the test on friday .
 
-**09 september **
+**09 september**
 
 
 Karabo: 
