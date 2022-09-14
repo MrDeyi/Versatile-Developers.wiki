@@ -28,23 +28,32 @@ Faith : The password strength needs to be improved , I can help with that. can w
 
 Mosis : sop the firebase won't check the password , hence we did not implement that last time , if we have time we can work on that .
 
+Karabo : I am clueless as to how the follow friends functionality work
+
+Mandilakhe : For now if you click on the follow , you add the person to the friends column in the database.
+
+
+
 
 Sprint 2 User Stories : 
 
-User must be able to edit their profile
-implement the follow friends functionality
-implement the chat functionality
-bus schedule
-user should be able to view statuses
-User should be able to search and join groups
-user should be able to like, share  and comment on other users posts
-User should be able to reset password
-User should be able to delete messages 
-User should be able to exit groups
-user should be able to delete their account 
-user should be able to block a person
+* User must be able to edit their profile
+* implement the follow friends functionality
+* implement the chat functionality
+* user should be able to see the bus schedule
+* user should be able to view statuses
+* User should be able to search and join groups
+* user should be able to like, share  and comment on other users posts
+* User should be able to reset password
+* User should be able to delete messages 
+* User should be able to exit groups
+* user should be able to delete their account 
+* user should be able to block a person
 
-Karabo shared a repo we can use to learn how to do tests
+Karabo shared a repo we can use to learn how to do tests.
+
+
+**# Daily Scrum**
 
 
 
