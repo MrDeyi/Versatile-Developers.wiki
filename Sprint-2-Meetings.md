@@ -7,7 +7,9 @@
 5.     Faith Moraka Moruti - 2161969
 
 ##  Sprint Planning
-Date: 07 September 
+
+**Date: 07 September**
+
 Apologies – None
 
 After our marking we realized we did quite well for the first sprint and we plan on keeping the spirit.The main issue in the previous sprint was tests and we plan to do better for that one .
