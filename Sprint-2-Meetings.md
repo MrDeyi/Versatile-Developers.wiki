@@ -93,7 +93,7 @@ Mila:
 
 Faith:
 
-13 september 
+**13 september **
 
 
 Karabo: 
@@ -106,7 +106,7 @@ Mila:
 
 Faith:
 
-14 september 
+**14 september **
 
 
 Karabo: 
@@ -119,7 +119,7 @@ Mila:
 
 Faith:
 
-15 september 
+**15 september **
 
 
 Karabo: 
@@ -132,7 +132,7 @@ Mila:
 
 Faith:
 
-16 september 
+**16 september **
 
 
 Karabo: 
@@ -145,7 +145,7 @@ Mila:
 
 Faith:
 
-19 september 
+**19 september **
 
 
 Karabo: 
@@ -158,7 +158,7 @@ Mila:
 
 Faith:
 
-20 september 
+**20 september **
 
 
 Karabo: 
@@ -173,6 +173,13 @@ Faith:
 
 
 ## **# Sprint Review**
+
+
+**## # Backlog Refinement(20 september)**
+
+
+****Sprint retrospective** **( 20 september )
+
 
 
 
