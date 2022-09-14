@@ -65,7 +65,7 @@ Mandilakhe:
 
 Mila: 
 
-Faith: 
+Faith: No update yet , I am preparing for the test on friday .
 
 **09 september **
 
@@ -78,7 +78,7 @@ Mandilakhe:
 
 Mila: 
 
-Faith:
+Faith: No update , I am resting .
 
 **12 september**
 
@@ -91,7 +91,7 @@ Mandilakhe:
 
 Mila: 
 
-Faith:
+Faith: starting to work on the documentation and diagrams for the sprint . 
 
 **13 september **
 
@@ -104,7 +104,7 @@ Mandilakhe:
 
 Mila: 
 
-Faith:
+Faith: I am still trying to figure out how i can work using the school machines , since they do not have the tools that we are using .
 
 **14 september **
 
@@ -117,7 +117,7 @@ Mandilakhe:
 
 Mila: 
 
-Faith:
+Faith: Compiled the sprint planning minutes and updated the entire documentation on wiki 
 
 **15 september **
 
@@ -178,7 +178,7 @@ Faith:
 **## # Backlog Refinement(20 september)**
 
 
-****Sprint retrospective** **( 20 september )
+**## # Sprint retrospective ( 20 september )**
 
 
 
