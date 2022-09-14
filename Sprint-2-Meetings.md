@@ -55,7 +55,7 @@ Karabo shared a repo we can use to learn how to do tests.
 
 ## Daily Scrum
 
-**08 september **
+**08 september**
 
 Karabo: 
 
@@ -93,7 +93,7 @@ Mila:
 
 Faith: starting to work on the documentation and diagrams for the sprint . 
 
-**13 september **
+**13 september**
 
 
 Karabo: 
@@ -106,7 +106,7 @@ Mila:
 
 Faith: I am still trying to figure out how i can work using the school machines , since they do not have the tools that we are using .
 
-**14 september **
+**14 september**
 
 
 Karabo: 
@@ -119,7 +119,7 @@ Mila:
 
 Faith: Compiled the sprint planning minutes and updated the entire documentation on wiki 
 
-**15 september **
+**15 september**
 
 
 Karabo: 
@@ -132,7 +132,7 @@ Mila:
 
 Faith:
 
-**16 september **
+**16 september**
 
 
 Karabo: 
@@ -145,7 +145,7 @@ Mila:
 
 Faith:
 
-**19 september **
+**19 september**
 
 
 Karabo: 
@@ -158,7 +158,7 @@ Mila:
 
 Faith:
 
-**20 september **
+**20 september**
 
 
 Karabo: 
