@@ -63,7 +63,7 @@ Karabo:
 
 Mosis:
 
-Mandilakhe: 
+Mandilakhe: No update 
 
 Mila: 
 
@@ -76,7 +76,7 @@ Karabo:
 
 Mosis:
 
-Mandilakhe: 
+Mandilakhe: No update
 
 Mila: 
 
@@ -89,7 +89,7 @@ Karabo:
 
 Mosis:
 
-Mandilakhe: 
+Mandilakhe: Working on the like botton.
 
 Mila: 
 
@@ -102,7 +102,7 @@ Karabo:
 
 Mosis:
 
-Mandilakhe: 
+Mandilakhe: Working on the bus schedule.
 
 Mila: 
 
@@ -115,7 +115,7 @@ Karabo:
 
 Mosis:
 
-Mandilakhe: 
+Mandilakhe: Working on viewing status
 
 Mila: 
 
@@ -128,7 +128,7 @@ Karabo:
 
 Mosis:
 
-Mandilakhe: 
+Mandilakhe: No update
 
 Mila: 
 
