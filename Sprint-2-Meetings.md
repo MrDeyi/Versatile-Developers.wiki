@@ -55,6 +55,125 @@ Karabo shared a repo we can use to learn how to do tests.
 
 ## **# Daily Scrum**
 
+**08 september **
+
+Karabo: 
+
+Mosis:
+
+Mandilakhe: 
+
+Mila: 
+
+Faith: 
+
+**09 september **
+
+
+Karabo: 
+
+Mosis:
+
+Mandilakhe: 
+
+Mila: 
+
+Faith:
+
+**12 september**
+
+
+Karabo: 
+
+Mosis:
+
+Mandilakhe: 
+
+Mila: 
+
+Faith:
+
+13 september 
+
+
+Karabo: 
+
+Mosis:
+
+Mandilakhe: 
+
+Mila: 
+
+Faith:
+
+14 september 
+
+
+Karabo: 
+
+Mosis:
+
+Mandilakhe: 
+
+Mila: 
+
+Faith:
+
+15 september 
+
+
+Karabo: 
+
+Mosis:
+
+Mandilakhe: 
+
+Mila: 
+
+Faith:
+
+16 september 
+
+
+Karabo: 
+
+Mosis:
+
+Mandilakhe: 
+
+Mila: 
+
+Faith:
+
+19 september 
+
+
+Karabo: 
+
+Mosis:
+
+Mandilakhe: 
+
+Mila: 
+
+Faith:
+
+20 september 
+
+
+Karabo: 
+
+Mosis:
+
+Mandilakhe: 
+
+Mila: 
+
+Faith:
+
+
+## **# Sprint Review**
+
 
 
 
