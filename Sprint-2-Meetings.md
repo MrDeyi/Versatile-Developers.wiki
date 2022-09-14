@@ -10,7 +10,7 @@
 Date: 07 September 
 Apologies – None
 
-After our marking we realized we did quite well for the first sprint and we plan on keeping the spirit.The main issue in the previous sprint was test and we plan to do better for that one .
+After our marking we realized we did quite well for the first sprint and we plan on keeping the spirit.The main issue in the previous sprint was tests and we plan to do better for that one .
 
 Mosis : for the second sprint we will do our login with a google account and do an auto login 
 
@@ -30,4 +30,22 @@ Mosis : sop the firebase won't check the password , hence we did not implement t
 
 
 Sprint 2 User Stories : 
+
+User must be able to edit their profile
+implement the follow friends functionality
+implement the chat functionality
+bus schedule
+user should be able to view statuses
+User should be able to search and join groups
+user should be able to like, share  and comment on other users posts
+User should be able to reset password
+User should be able to delete messages 
+User should be able to exit groups
+user should be able to delete their account 
+user should be able to block a person
+
+Karabo shared a repo we can use to learn how to do tests
+
+
+
 
