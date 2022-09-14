@@ -35,7 +35,7 @@ Mandilakhe : For now if you click on the follow , you add the person to the frie
 
 
 
-**Sprint 2 User Stories : **
+**Sprint 2 User Stories :** 
 
 * User must be able to edit their profile
 * implement the follow friends functionality
