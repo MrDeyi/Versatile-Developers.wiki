@@ -65,7 +65,7 @@ Mosis:
 
 Mandilakhe: No update 
 
-Mila: 
+Mila: No update.
 
 Faith: No update yet , I am preparing for the test on friday .
 
@@ -78,7 +78,7 @@ Mosis:
 
 Mandilakhe: No update
 
-Mila: 
+Mila: Checked how can we best fix our Taiga.
 
 Faith: No update , I am resting .
 
@@ -91,7 +91,7 @@ Mosis:
 
 Mandilakhe: Working on the like botton.
 
-Mila: 
+Mila: No update
 
 Faith: starting to work on the documentation and diagrams for the sprint . 
 
@@ -104,7 +104,7 @@ Mosis:
 
 Mandilakhe: Working on the bus schedule.
 
-Mila: 
+Mila: Working on documenting the user stories for this Sprint.
 
 Faith: I am still trying to figure out how i can work using the school machines , since they do not have the tools that we are using .
 
@@ -117,7 +117,7 @@ Mosis:
 
 Mandilakhe: Working on viewing status
 
-Mila: 
+Mila: Fixed the backlog refinement on Taiga.
 
 Faith: Compiled the sprint planning minutes and updated the entire documentation on wiki 
 
@@ -130,7 +130,7 @@ Mosis:
 
 Mandilakhe: No update
 
-Mila: 
+Mila: Completed State , Activity and Use Case Diagrams.
 
 Faith:
 
