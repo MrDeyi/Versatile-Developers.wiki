@@ -132,7 +132,7 @@ Mandilakhe: No update
 
 Mila: Completed State , Activity and Use Case Diagrams.
 
-Faith:
+Faith: worked on refining the existing deployment diagram and working on the component diagram.
 
 **16 september**
 
