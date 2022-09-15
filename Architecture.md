@@ -42,8 +42,4 @@ Deployment Diagram:
 
 
 
-Use case diagram:
-
-![image](https://user-images.githubusercontent.com/93807090/186473599-d80438e2-37cb-4812-9ac5-6331f26ed693.png)
-
 
