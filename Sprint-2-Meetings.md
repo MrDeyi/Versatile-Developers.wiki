@@ -59,7 +59,7 @@ Karabo shared a repo we can use to learn how to do tests.
 
 **08 september**
 
-Karabo: 
+Karabo: updating the event component
 
 Mosis:
 
@@ -72,7 +72,7 @@ Faith: No update yet , I am preparing for the test on friday .
 **09 september**
 
 
-Karabo: 
+Karabo: No updates, waiting for Moses to set up the database
 
 Mosis:
 
@@ -85,7 +85,7 @@ Faith: No update , I am resting .
 **12 september**
 
 
-Karabo: 
+Karabo: No update
 
 Mosis:
 
@@ -98,7 +98,7 @@ Faith: starting to work on the documentation and diagrams for the sprint .
 **13 september**
 
 
-Karabo: 
+Karabo: Working on the follow feature
 
 Mosis:
 
@@ -111,7 +111,7 @@ Faith: I am still trying to figure out how i can work using the school machines 
 **14 september**
 
 
-Karabo: 
+Karabo: No updates, waiting for Moses to set up the database
 
 Mosis:
 
@@ -124,7 +124,7 @@ Faith: Compiled the sprint planning minutes and updated the entire documentation
 **15 september**
 
 
-Karabo: 
+Karabo: Working on the follow feature
 
 Mosis:
 
@@ -137,7 +137,7 @@ Faith: worked on refining the existing deployment diagram and working on the com
 **16 september**
 
 
-Karabo: 
+Karabo: Working on the follow feature
 
 Mosis:
 
@@ -150,7 +150,7 @@ Faith:
 **19 september**
 
 
-Karabo: 
+Karabo: Working on the follow feature
 
 Mosis:
 
@@ -163,7 +163,7 @@ Faith:
 **20 september**
 
 
-Karabo: 
+Karabo: Working on the follow feature
 
 Mosis:
 
