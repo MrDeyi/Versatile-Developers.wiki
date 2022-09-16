@@ -145,7 +145,7 @@ Mandilakhe:
 
 Mila: 
 
-Faith:
+Faith: No update.
 
 **19 september**
 
