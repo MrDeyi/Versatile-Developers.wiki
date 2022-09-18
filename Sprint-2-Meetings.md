@@ -141,7 +141,7 @@ Karabo: Working on the follow feature
 
 Mosis:
 
-Mandilakhe: 
+Mandilakhe: working on testing
 
 Mila: 
 
@@ -154,7 +154,7 @@ Karabo: Working on the follow feature
 
 Mosis:
 
-Mandilakhe: 
+Mandilakhe: working on testing
 
 Mila: 
 
@@ -167,7 +167,7 @@ Karabo: Working on the follow feature
 
 Mosis:
 
-Mandilakhe: 
+Mandilakhe: working on testing
 
 Mila: 
 
