@@ -1,0 +1,15 @@
+Activity Diagram
+
+![Activity_sub](https://user-images.githubusercontent.com/48403092/192210402-aee29b7c-b38d-4f98-9b5a-ee5ea5889c2e.png)
+
+
+State Diagram
+
+![State_Sprint2_sub](https://user-images.githubusercontent.com/48403092/192210479-4448b3ab-71d7-4fe3-b347-7218c39dbf63.png)
+
+
+Use Case Diagram
+
+![UseCase_sub](https://user-images.githubusercontent.com/48403092/192210545-aa74aaeb-305d-4e50-ac09-db577d0f61c3.png)
+
+
