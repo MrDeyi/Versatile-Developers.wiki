@@ -143,7 +143,7 @@ Mosis:
 
 Mandilakhe: working on testing
 
-Mila: 
+Mila: Modifying the diarams
 
 Faith: No update.
 
@@ -156,7 +156,7 @@ Mosis:
 
 Mandilakhe: working on testing
 
-Mila: 
+Mila: no update
 
 Faith:
 
@@ -169,7 +169,7 @@ Mosis:
 
 Mandilakhe: working on testing
 
-Mila: 
+Mila: Finalizing documentation and worked on Taiga
 
 Faith:
 
