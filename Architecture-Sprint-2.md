@@ -12,4 +12,8 @@ Use Case Diagram
 
 ![UseCase_sub](https://user-images.githubusercontent.com/48403092/192210545-aa74aaeb-305d-4e50-ac09-db577d0f61c3.png)
 
+Component Digram
+
+![image](https://user-images.githubusercontent.com/93807090/186461499-bc37d5b6-9eec-4ae4-84fa-ff3938cad1f9.png)
+
 
