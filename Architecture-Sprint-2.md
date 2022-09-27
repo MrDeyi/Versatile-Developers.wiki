@@ -14,7 +14,7 @@ Use Case Diagram
 
 Component Diagram
 
-![image](https://user-images.githubusercontent.com/93807090/192605772-c02e3080-4521-4a80-9427-35995e70639d.png)
+![image](https://user-images.githubusercontent.com/93807090/192626008-550c1e58-f28d-4f97-8c56-6c6d7bf83263.png)
 
 
 
