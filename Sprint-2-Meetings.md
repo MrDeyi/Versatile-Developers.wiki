@@ -179,6 +179,19 @@ Faith: no updates
 Date : 26 /09/22
 
 apologies : none 
+Attendees:
+
+Karabo
+
+Mosis
+
+Mandilakhe
+
+Mila
+
+Faith
+
+The client :+1: 
 
 Time : 12:30 - 13:00
 
@@ -188,8 +201,45 @@ He did not give us any user stories to work on except that we continue with all 
 
 ## **Backlog Refinement(20 September)**
 
+Date : 20/09/22
 
-## **Sprint retrospective ( 20 September )**
+apologies : none 
+
+Attendees:
+
+Karabo
+
+Mosis
+
+Mandilakhe
+
+Mila
+
+Faith
+
+
+we changed the priority of some of the user stories. Due to the amount of time we had we de4cided to move some user stories like: chats , deleting messages, blocking a person, following a person to the next sprint. Everyone suggested the user stories they would like to keep for the current sprint and the ones they want to drop for now .More details on Taiga.
+
+
+## **Sprint retrospective ( 23 September )**
+
+Date : 23 /09/22
+
+apologies : none 
+
+Attendees:
+
+Karabo
+
+Mosis
+
+Mandilakhe
+
+Mila
+
+Faith
+
+so in this meeting we did not discuss much , rather than looking at the time we are left with and the progress of our app . And we realized that we still have a lot to work on for this app to fully function. we plan on trying more user stories for the next sprint for us to cover most parts of the app. 
 
 
 
