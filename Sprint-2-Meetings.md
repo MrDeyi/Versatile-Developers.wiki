@@ -182,7 +182,7 @@ apologies : none
 
 Time : 12:30 - 13:00
 
-
+we met with the client on monday . For this sprint he was happy with our progress and how the app is coming along. The vision of the app is coming together.
 
 
 ## **Backlog Refinement(20 september)**
