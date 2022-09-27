@@ -171,10 +171,10 @@ Mandilakhe: working on testing
 
 Mila: Finalizing documentation and worked on Taiga
 
-Faith:
+Faith: no updates
 
 
-## **Sprint Review**
+## **Sprint Review** (26 September)
 
 
 ## **Backlog Refinement(20 september)**
