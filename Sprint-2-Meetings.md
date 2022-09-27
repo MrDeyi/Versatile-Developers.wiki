@@ -173,6 +173,42 @@ Mila: Finalizing documentation and worked on Taiga
 
 Faith: no updates
 
+**21 September** 
+
+Karabo:
+
+Mosis:
+
+Mandilakhe: 
+
+Mila:
+
+Faith:
+
+22 September 
+
+Karabo:
+
+Mosis:
+
+Mandilakhe: 
+
+Mila:
+
+Faith:
+
+23 September 
+
+Karabo:
+
+Mosis:
+
+Mandilakhe: 
+
+Mila:
+
+Faith:
+
 
 ## **Sprint Review** (26 September)
 
