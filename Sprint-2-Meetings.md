@@ -176,6 +176,14 @@ Faith: no updates
 
 ## **Sprint Review** (26 September)
 
+Date : 26 /09/22
+
+apologies : none 
+
+Time : 12:30 - 13:00
+
+
+
 
 ## **Backlog Refinement(20 september)**
 
