@@ -12,16 +12,11 @@ Use Case Diagram
 
 ![UseCase_sub](https://user-images.githubusercontent.com/48403092/192210545-aa74aaeb-305d-4e50-ac09-db577d0f61c3.png)
 
-Component Digram
+Component Diagram
+
+![image](https://user-images.githubusercontent.com/93807090/192605772-c02e3080-4521-4a80-9427-35995e70639d.png)
 
 
-
-![image](https://user-images.githubusercontent.com/93807090/192605560-08418539-df12-4a48-a5c1-6400ec4e5981.png)
-
-
-later sprint.
-
-![image](https://user-images.githubusercontent.com/93807090/186461499-bc37d5b6-9eec-4ae4-84fa-ff3938cad1f9.png)
 
 Deployment Diagram:
 
