@@ -28,6 +28,13 @@ Faith
 
 The client 
 
+we met with the client on Monday . For this sprint he was happy with our progress and how the app is coming along. The vision of the app is coming together. He did say that we need to work on our UI design .He4 said we should work on the bus schedule more . He also recommended we implement the chat functionality since we decided to go with another user story for this sprint. He did not give us any user stories to work on except that we continue with all the ones we had.
+
+For this sprint we are continuing with the user stories from the previous sprint's backlog:
+
+
+
+
 # **Daily scrum**
 
 29 September
