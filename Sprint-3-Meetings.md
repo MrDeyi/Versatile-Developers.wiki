@@ -14,6 +14,20 @@
 
 # **Sprint planning**
 
+apologies : none Attendees:
+
+Karabo
+
+Mosis
+
+Mandilakhe
+
+Mila
+
+Faith
+
+The client 
+
 # **Daily scrum**
 
 29 September
