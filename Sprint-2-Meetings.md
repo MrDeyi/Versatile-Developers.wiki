@@ -61,7 +61,7 @@ Karabo shared a repo we can use to learn how to do tests.
 
 Karabo: updating the event component
 
-Mosis:
+Mosis: setting firebase database environment
 
 Mandilakhe: No update 
 
@@ -74,7 +74,7 @@ Faith: No update yet , I am preparing for the test on friday .
 
 Karabo: No updates, waiting for Moses to set up the database
 
-Mosis:
+Mosis: had some trouble with firebase ,still on it
 
 Mandilakhe: No update
 
@@ -87,7 +87,7 @@ Faith: No update , I am resting .
 
 Karabo: No update
 
-Mosis:
+Mosis: started working on Profile component
 
 Mandilakhe: Working on the like botton.
 
@@ -100,7 +100,7 @@ Faith: starting to work on the documentation and diagrams for the sprint .
 
 Karabo: Working on the follow feature
 
-Mosis:
+Mosis: Done with the front end
 
 Mandilakhe: Working on the bus schedule.
 
@@ -113,7 +113,7 @@ Faith: I am still trying to figure out how i can work using the school machines 
 
 Karabo: No updates, waiting for Moses to set up the database
 
-Mosis:
+Mosis: Working with APIs
 
 Mandilakhe: Working on viewing status
 
@@ -126,7 +126,7 @@ Faith: Compiled the sprint planning minutes and updated the entire documentation
 
 Karabo: Working on the follow feature
 
-Mosis:
+Mosis: No update
 
 Mandilakhe: No update
 
@@ -139,7 +139,7 @@ Faith: worked on refining the existing deployment diagram and working on the com
 
 Karabo: Working on the follow feature
 
-Mosis:
+Mosis: Working on Profile picture updates
 
 Mandilakhe: working on testing
 
@@ -147,12 +147,12 @@ Mila: Modifying the diarams
 
 Faith: No update.
 
-**19 september**
+**19 september** 
 
 
 Karabo: Working on the follow feature
 
-Mosis:
+Mosis: No updates
 
 Mandilakhe: working on testing
 
@@ -165,7 +165,7 @@ Faith:
 
 Karabo: Working on the follow feature
 
-Mosis:
+Mosis: No updates
 
 Mandilakhe: working on testing
 
