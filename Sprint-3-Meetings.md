@@ -169,4 +169,4 @@ Mila
 
 Faith
 
-so in this meeting we did not discuss much , rather than looking at the time we are left with and the progress of our app . And we realized that we still have a lot to work on for this app to fully function. we plan on trying more user stories for the next sprint for us to cover most parts of the app.
+so in this meeting we did not discuss much , rather than looking at the time we are left with and the progress of our app . And we realized that we still have a lot to work on for this app to fully function. we plan on trying more user stories for the next sprint for us to cover most parts of the app.One thing we want to do well is to alert each other when we have pushed and push as soon as we are done working on components .And also pull each time we start working to avoid conflicts and non-consistency.
