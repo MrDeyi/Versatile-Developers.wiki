@@ -149,6 +149,24 @@ Faith: No updates
 
 # **Backlog Refinement**
 
+Date: 07/10/2022
+
+apologies : none
+
+Attendees:
+
+Karabo
+
+Mosis
+
+Mandilakhe
+
+Mila
+
+Faith
+
+we changed the priority of some of the user stories. Due to the amount of time we had we de4cided to move some user stories to the next sprint. Everyone suggested the user stories they would like to keep for the current sprint and the ones they want to drop for now .More details on Taiga.
+
 # **Sprint Review**
 
 # **Sprint Retrospective**
