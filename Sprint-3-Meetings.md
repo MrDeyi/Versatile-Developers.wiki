@@ -169,6 +169,22 @@ we changed the priority of some of the user stories. Due to the amount of time w
 
 # **Sprint Review**
 
+Date : 
+
+apologies : none Attendees:
+
+Karabo
+
+Mosis
+
+Mandilakhe
+
+Mila
+
+Faith
+
+The client 
+
 # **Sprint Retrospective**
 
 Date : 10/10/2022
