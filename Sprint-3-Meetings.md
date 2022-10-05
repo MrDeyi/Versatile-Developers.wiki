@@ -58,7 +58,7 @@ Mike:
 
 Mila:
 
-Faith:
+Faith: No update 
 
 30 September 
 
@@ -70,7 +70,7 @@ Mike:
 
 Mila:
 
-Faith:
+Faith: I was doing AAA catchup :)
 
 03 October
 
@@ -82,7 +82,7 @@ Mike:
 
 Mila:
 
-Faith:
+Faith: started with documentation for sprint 3 
 
 04 October
 
@@ -94,7 +94,7 @@ Mike:
 
 Mila:
 
-Faith:
+Faith: che4cked our backlog to look at what we can work on for this sprint.
 
 05 October 
 
@@ -106,7 +106,7 @@ Mike:
 
 Mila:
 
-Faith:
+Faith: Completed sprint's meeting minutes 
 
 06 October
 
@@ -142,7 +142,7 @@ Mike:
 
 Mila:
 
-Faith:
+Faith: No updates 
 
 
 
