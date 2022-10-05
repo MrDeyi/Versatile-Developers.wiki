@@ -152,3 +152,21 @@ Faith: No updates
 # **Sprint Review**
 
 # **Sprint Retrospective**
+
+Date : 10/10/2022
+
+apologies : none
+
+Attendees:
+
+Karabo
+
+Mosis
+
+Mandilakhe
+
+Mila
+
+Faith
+
+so in this meeting we did not discuss much , rather than looking at the time we are left with and the progress of our app . And we realized that we still have a lot to work on for this app to fully function. we plan on trying more user stories for the next sprint for us to cover most parts of the app.
