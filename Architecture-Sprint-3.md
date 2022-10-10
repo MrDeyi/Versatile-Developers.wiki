@@ -9,3 +9,8 @@
 **State Diagram**
 
 ![State Diagram 3](https://user-images.githubusercontent.com/48403092/194939036-3c81555b-214e-4425-83f0-1cdf3883d576.png)
+
+**Deployment Diagram**
+
+![image](https://user-images.githubusercontent.com/48403092/194939258-61c55a7d-e37a-413c-a249-187c12895202.png)
+
