@@ -1,1 +1,11 @@
-..
+**Use Case Diagram**
+
+![Use Case Diagram 3](https://user-images.githubusercontent.com/48403092/194935886-60a440f9-7d82-4e8f-be6f-a1faa011b05b.png)
+
+**Activity Diagram**
+
+![Activity sprint 3](https://user-images.githubusercontent.com/48403092/194936031-f0ec52a3-0f48-4d0a-bc3c-726b2bcc52e4.png)
+
+**State Diagram**
+
+![State Diagram 3](https://user-images.githubusercontent.com/48403092/194939036-3c81555b-214e-4425-83f0-1cdf3883d576.png)
