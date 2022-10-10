@@ -16,5 +16,7 @@
 
 **Component Diagram**
 
+![image](https://user-images.githubusercontent.com/48403092/194940902-388f6407-b2cd-441d-841d-1b69383b147c.png)
+
 
 
