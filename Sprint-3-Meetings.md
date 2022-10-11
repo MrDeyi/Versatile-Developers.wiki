@@ -50,7 +50,7 @@ Sprint 3 User Stories :
 
 29 September
 
-Mosis:
+Mosis: create front end for view profile 
 
 Karabo: 
 
@@ -62,7 +62,7 @@ Faith: No update
 
 30 September 
 
-Mosis:
+Mosis: creating APIs for backend
 
 Karabo: 
 
@@ -74,7 +74,7 @@ Faith: I was doing AAA catchup :)
 
 03 October
 
-Mosis:
+Mosis: No updates
 
 Karabo: 
 
@@ -86,7 +86,7 @@ Faith: started with documentation for sprint 3
 
 04 October
 
-Mosis:
+Mosis: No updates
 
 Karabo: 
 
@@ -98,7 +98,7 @@ Faith: che4cked our backlog to look at what we can work on for this sprint.
 
 05 October 
 
-Mosis:
+Mosis: intergrating with Mike
 
 Karabo: 
 
@@ -110,7 +110,7 @@ Faith: Completed sprint's meeting minutes
 
 06 October
 
-Mosis:
+Mosis: No updates
 
 Karabo: 
 
@@ -134,7 +134,7 @@ Faith:
 
 10 October
 
-Mosis:
+Mosis: No updates
 
 Karabo: 
 
