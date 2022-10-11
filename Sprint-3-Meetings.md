@@ -54,7 +54,7 @@ Mosis: create front end for view profile
 
 Karabo: 
 
-Mike:
+Mandilake: working on the share functionality
 
 Mila:
 
@@ -66,7 +66,7 @@ Mosis: creating APIs for backend
 
 Karabo: 
 
-Mike:
+Mandilake: still working on the share
 
 Mila:
 
@@ -78,7 +78,7 @@ Mosis: No updates
 
 Karabo: 
 
-Mike:
+Mandilake: working on API 
 
 Mila:
 
@@ -90,7 +90,7 @@ Mosis: No updates
 
 Karabo: 
 
-Mike:
+Mandilake: no updates
 
 Mila:
 
@@ -102,7 +102,7 @@ Mosis: intergrating with Mike
 
 Karabo: 
 
-Mike:
+Mandilake: working on the search funtionality
 
 Mila:
 
@@ -114,7 +114,7 @@ Mosis: No updates
 
 Karabo: 
 
-Mike:
+Mandilake: working on the bus reminder
 
 Mila:
 
@@ -126,7 +126,7 @@ Mosis:
 
 Karabo: 
 
-Mike:
+Mandilake: working on testing 
 
 Mila:
 
@@ -138,7 +138,7 @@ Mosis: No updates
 
 Karabo: 
 
-Mike:
+Mandilake: more testing.
 
 Mila:
 
@@ -169,7 +169,7 @@ we changed the priority of some of the user stories. Due to the amount of time w
 
 # **Sprint Review**
 
-Date : 
+Date : 12/10/2022
 
 apologies : none Attendees:
 
@@ -187,7 +187,7 @@ The client
 
 # **Sprint Retrospective**
 
-Date : 10/10/2022
+Date : 11/10/2022
 
 apologies : none
 
