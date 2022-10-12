@@ -52,7 +52,7 @@ Sprint 3 User Stories :
 
 Mosis: create front end for view profile 
 
-Karabo: 
+Karabo: Working on the follow feature 
 
 Mandilake: working on the share functionality
 
@@ -64,7 +64,7 @@ Faith: No update
 
 Mosis: creating APIs for backend
 
-Karabo: 
+Karabo: No updates 
 
 Mandilake: still working on the share
 
@@ -76,7 +76,7 @@ Faith: I was doing AAA catchup :)
 
 Mosis: No updates
 
-Karabo: 
+Karabo: Having problems with the database 
 
 Mandilake: working on API 
 
@@ -88,7 +88,7 @@ Faith: started with documentation for sprint 3
 
 Mosis: No updates
 
-Karabo: 
+Karabo: No updates 
 
 Mandilake: no updates
 
@@ -100,7 +100,7 @@ Faith: che4cked our backlog to look at what we can work on for this sprint.
 
 Mosis: intergrating with Mike
 
-Karabo: 
+Karabo: Still working on the follow feature 
 
 Mandilake: working on the search funtionality
 
@@ -112,7 +112,7 @@ Faith: Completed sprint's meeting minutes
 
 Mosis: No updates
 
-Karabo: 
+Karabo: Finishing up the follow feature 
 
 Mandilake: working on the bus reminder
 
@@ -124,7 +124,7 @@ Faith:
 
 Mosis:
 
-Karabo: 
+Karabo: No updates 
 
 Mandilake: working on testing 
 
@@ -136,7 +136,7 @@ Faith:
 
 Mosis: No updates
 
-Karabo: 
+Karabo: fixing the follow feature errors 
 
 Mandilake: more testing.
 
