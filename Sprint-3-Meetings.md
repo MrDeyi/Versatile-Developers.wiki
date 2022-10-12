@@ -56,7 +56,7 @@ Karabo: Working on the follow feature
 
 Mandilake: working on the share functionality
 
-Mila:
+Mila: no update
 
 Faith: No update 
 
@@ -80,7 +80,7 @@ Karabo: Having problems with the database
 
 Mandilake: working on API 
 
-Mila:
+Mila: working with state diagrams 
 
 Faith: started with documentation for sprint 3 
 
@@ -116,7 +116,7 @@ Karabo: Finishing up the follow feature
 
 Mandilake: working on the bus reminder
 
-Mila: No updates
+Mila: updated taiga
 
 Faith: No update
 
@@ -128,7 +128,7 @@ Karabo: No updates
 
 Mandilake: working on testing 
 
-Mila: No updates
+Mila: worked on activity , use case diagrams
 
 Faith: No update
 
