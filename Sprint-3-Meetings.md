@@ -68,7 +68,7 @@ Karabo: No updates
 
 Mandilake: still working on the share
 
-Mila:
+Mila:No updates
 
 Faith: I was doing AAA catchup :)
 
@@ -92,7 +92,7 @@ Karabo: No updates
 
 Mandilake: no updates
 
-Mila:
+Mila: No updates
 
 Faith: che4cked our backlog to look at what we can work on for this sprint.
 
@@ -104,7 +104,7 @@ Karabo: Still working on the follow feature
 
 Mandilake: working on the search funtionality
 
-Mila:
+Mila: No updates
 
 Faith: Completed sprint's meeting minutes 
 
@@ -116,7 +116,7 @@ Karabo: Finishing up the follow feature
 
 Mandilake: working on the bus reminder
 
-Mila:
+Mila: No updates
 
 Faith: No update
 
@@ -128,7 +128,7 @@ Karabo: No updates
 
 Mandilake: working on testing 
 
-Mila:
+Mila: No updates
 
 Faith: No update
 
@@ -140,7 +140,7 @@ Karabo: fixing the follow feature errors
 
 Mandilake: more testing.
 
-Mila:
+Mila: No updates
 
 Faith: No updates 
 
