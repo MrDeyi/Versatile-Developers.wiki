@@ -169,6 +169,14 @@ we changed the priority of some of the user stories. Due to the amount of time w
 
 # **Sprint Review**
 
+We met with the client to review this sprint. He was happy with the implementation of the user stories for this sprint. He also advised we finish with all these before marking next week. Also he added that we must try to make the software bug-free and the user experience must be good.
+
+He Recommended that we implement the following user stories for the next sprint:
+
+-Ability for users to block accounts 
+-Users should be able to report inappropriate posts 
+-Mute the stories of friends so that they are not visible
+
 Date : 12/10/2022
 
 apologies : none Attendees:
@@ -183,12 +191,11 @@ Mila
 
 Faith
 
-The client
-Time : 12:30 - 13:00
-
-we met with the client on Monday . For this sprint he was happy with our progress and how the app is coming along. The vision of the app is coming together. He did say that we need to work on our UI design .He4 said we should work on the bus schedule more . He also recommended we implement the chat functionality since we decided to go with another user story for this sprint. He did not give us any user stories to work on except that we continue with all the ones we had. 
+The client 
 
 # **Sprint Retrospective**
+
+So far so good, everyone is working on their user stories and working on time
 
 Date : 11/10/2022
 
