@@ -118,7 +118,7 @@ Mandilake: working on the bus reminder
 
 Mila:
 
-Faith:
+Faith: No update
 
 07 October
 
@@ -130,7 +130,7 @@ Mandilake: working on testing
 
 Mila:
 
-Faith:
+Faith: No update
 
 10 October
 
