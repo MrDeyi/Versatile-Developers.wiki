@@ -17,6 +17,112 @@
 
 # **Daily scrum**
 
+Mosis: No updates
+
+Karabo: No updates
+
+Mandilake: no updates
+
+Mila: No updates
+
+Faith: No updates
+
+Mosis: No updates
+
+Karabo: No updates
+
+Mandilake: no updates
+
+Mila: No updates
+
+Faith: No updates
+
+
+
+Mosis: No updates
+
+Karabo: No updates
+
+Mandilake: no updates
+
+Mila: No updates
+
+Faith: No updates
+
+
+Mosis: No updates
+
+Karabo: No updates
+
+Mandilake: no updates
+
+Mila: No updates
+
+Faith: No updates
+
+
+Mosis: No updates
+
+Karabo: No updates
+
+Mandilake: no updates
+
+Mila: No updates
+
+Faith: No updates
+
+
+Mosis: No updates
+
+Karabo: No updates
+
+Mandilake: no updates
+
+Mila: No updates
+
+Faith: No updates
+
+Mosis: No updates
+
+Karabo: No updates
+
+Mandilake: no updates
+
+Mila: No updates
+
+Faith: No updates
+
+Mosis: No updates
+
+Karabo: No updates
+
+Mandilake: no updates
+
+Mila: No updates
+
+Faith: No updates
+
+Mosis: No updates
+
+Karabo: No updates
+
+Mandilake: no updates
+
+Mila: No updates
+
+Faith: No updates
+
+Mosis: No updates
+
+Karabo: No updates
+
+Mandilake: no updates
+
+Mila: No updates
+
+Faith: No updates
+
+
 # **Sprint backlog**
 
 # **sprint retrospective**
