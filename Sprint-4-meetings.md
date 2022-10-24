@@ -11,6 +11,14 @@
 
 
 
-
-
 # **Sprint planning**
+
+
+
+# **Daily scrum**
+
+# **Sprint backlog**
+
+# **sprint retrospective**
+
+# **sprint review**
