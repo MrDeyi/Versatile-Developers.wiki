@@ -138,7 +138,9 @@ Mila
 
 Faith
 
-For this sprint we need to focus on clearing the backlog and implementing as many user stories as we can . 
+For this sprint we need to focus on clearing the backlog and implementing as many user stories as we can.so that we can be ready for the polish in the next sprint.
+
+ 
 
 # **sprint retrospective**
 
