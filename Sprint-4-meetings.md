@@ -40,6 +40,7 @@ The user must be able to delete account
 The user must be able to join a group
 The user must be able to start a chat
 The user must be able to delete created and past events.
+users should be able to report inappropriate posts/messages
 
 
 
@@ -50,33 +51,20 @@ The user must be able to delete created and past events.
 
 14 October 2022
 
-Mosis: No updates
+Mosis: was preparing for OS
 
-Karabo: No updates
+Karabo: No updates , taking a break.
 
-Mandilake: no updates
+Mandilake: no updates on the project, just focusing a bit more on AAA
 
-Mila: No updates
+Mila: working on other projects for today
 
-Faith: No updates
+Faith: No updates, still not around .
 
-15 October 2022
+17 October 2022
+Mosis: structuring the database
 
-Mosis: No updates
-
-Karabo: No updates
-
-Mandilake: no updates
-
-Mila: No updates
-
-Faith: No updates
-
-
-
-Mosis: No updates
-
-Karabo: No updates
+Karabo: working on setting up the environment for new commits
 
 Mandilake: no updates
 
@@ -121,9 +109,9 @@ Faith: No updates
 21 October 2022
 Mosis: No updates
 
-Karabo: No updates
+Karabo:started implementing unfollow functionality
 
-Mandilake: no updates
+Mandilake: changing UI for the left panel
 
 Mila: No updates
 
