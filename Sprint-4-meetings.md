@@ -62,40 +62,46 @@ Mila: working on other projects for today
 Faith: No updates, still not around .
 
 17 October 2022
-Mosis: structuring the database
+
+Mosis: restructuring the database
 
 Karabo: working on setting up the environment for new commits
 
 Mandilake: no updates
 
-Mila: No updates
+Mila: started working on the architecture for the sprint
 
 Faith: No updates
+
 
 18 Ocober 2022
 
 Mosis: No updates
 
-Karabo: No updates
+Karabo: started working on the delete events user story
 
 Mandilake: no updates
 
-Mila: No updates
+Mila: compiled the 
 
 Faith: No updates
+
 
 19 October 2022
+
 Mosis: No updates
 
 Karabo: No updates
 
 Mandilake: no updates
 
-Mila: No updates
+Mila: uploaded the updated architectures on wiki
 
 Faith: No updates
+
 
 20 Ocober 2022
+
 Mosis: No updates
 
 Karabo: No updates
@@ -105,6 +111,7 @@ Mandilake: no updates
 Mila: No updates
 
 Faith: No updates
+
 
 21 October 2022
 Mosis: No updates
