@@ -122,7 +122,23 @@ Faith: No updates
 
 # **Sprint backlog**
 
+Date: 15/10/2022
 
+apologies : none
+
+Attendees:
+
+Karabo
+
+Mosis
+
+Mandilakhe
+
+Mila
+
+Faith
+
+For this sprint we need to focus on clearing the backlog and implementing as many user stories as we can . 
 
 # **sprint retrospective**
 
