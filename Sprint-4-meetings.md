@@ -56,7 +56,7 @@ users should be able to report inappropriate posts/messages
 
 # **Daily scrum**
 
-14 October 2022
+**14 October 2022**
 
 Mosis: was preparing for OS
 
@@ -69,7 +69,7 @@ Mila: working on other projects for today
 Faith: No updates, still not around .
 
 
-17 October 2022
+**17 October 2022**
 
 Mosis: restructuring the database
 
@@ -82,7 +82,7 @@ Mila: started working on the architecture for the sprint
 Faith: No updates
 
 
-18 October 2022
+**18 October 2022**
 
 Mosis: No updates
 
@@ -95,7 +95,7 @@ Mila: compiled the test driven development documetation
 Faith: No updates
 
 
-19 October 2022
+**19 October 2022**
 
 Mosis: 
 
@@ -108,7 +108,7 @@ Mila: uploaded the updated architectures on wiki
 Faith: No updates
 
 
-20 Ocober 2022
+**20 Ocober 2022**
 
 Mosis: cleaned the database .
 
@@ -121,7 +121,7 @@ Mila:
 Faith: No updates
 
 
-21 October 2022
+**21 October 2022**
 
 Mosis: No updates
 
