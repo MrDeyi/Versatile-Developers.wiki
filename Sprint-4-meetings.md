@@ -38,10 +38,15 @@ For this sprint we are continuing with the user stories from the previous sprint
 The user stories:
 
 The user must be able to unfollow other users
+
 The user must be able to delete account
+
 The user must be able to join a group
+
 The user must be able to start a chat
+
 The user must be able to delete created and past events.
+
 users should be able to report inappropriate posts/messages
 
 
