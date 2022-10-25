@@ -13,6 +13,8 @@
 
 # **Sprint planning**
 
+Date : 13/10/2022
+
 apologies : none 
 
 Attendees:
@@ -61,6 +63,7 @@ Mila: working on other projects for today
 
 Faith: No updates, still not around .
 
+
 17 October 2022
 
 Mosis: restructuring the database
@@ -74,7 +77,7 @@ Mila: started working on the architecture for the sprint
 Faith: No updates
 
 
-18 Ocober 2022
+18 October 2022
 
 Mosis: No updates
 
@@ -89,9 +92,9 @@ Faith: No updates
 
 19 October 2022
 
-Mosis: No updates
+Mosis: 
 
-Karabo: No updates
+Karabo: 
 
 Mandilake: no updates
 
@@ -102,13 +105,13 @@ Faith: No updates
 
 20 Ocober 2022
 
-Mosis: No updates
+Mosis: cleaned the database .
 
-Karabo: No updates
+Karabo:
 
-Mandilake: no updates
+Mandilake: working on the chats .
 
-Mila: No updates
+Mila: 
 
 Faith: No updates
 
@@ -123,7 +126,7 @@ Mandilake: changing UI for the left panel
 
 Mila: No updates
 
-Faith: No updates
+Faith: 
 
 
 
