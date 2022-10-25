@@ -82,7 +82,7 @@ Karabo: started working on the delete events user story
 
 Mandilake: no updates
 
-Mila: compiled the 
+Mila: compiled the test driven development documetation
 
 Faith: No updates
 
@@ -114,6 +114,7 @@ Faith: No updates
 
 
 21 October 2022
+
 Mosis: No updates
 
 Karabo:started implementing unfollow functionality
