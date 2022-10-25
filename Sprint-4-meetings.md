@@ -33,17 +33,11 @@ we met with the client on  the  . For this sprint he was happy with our progress
 
 For this sprint we are continuing with the user stories from the previous sprint's backlog.
 
+
+
 # **Daily scrum**
 
-Mosis: No updates
-
-Karabo: No updates
-
-Mandilake: no updates
-
-Mila: No updates
-
-Faith: No updates
+14 October 2022
 
 Mosis: No updates
 
@@ -55,18 +49,7 @@ Mila: No updates
 
 Faith: No updates
 
-
-
-Mosis: No updates
-
-Karabo: No updates
-
-Mandilake: no updates
-
-Mila: No updates
-
-Faith: No updates
-
+15 October 2022
 
 Mosis: No updates
 
@@ -79,16 +62,6 @@ Mila: No updates
 Faith: No updates
 
 
-Mosis: No updates
-
-Karabo: No updates
-
-Mandilake: no updates
-
-Mila: No updates
-
-Faith: No updates
-
 
 Mosis: No updates
 
@@ -100,15 +73,7 @@ Mila: No updates
 
 Faith: No updates
 
-Mosis: No updates
-
-Karabo: No updates
-
-Mandilake: no updates
-
-Mila: No updates
-
-Faith: No updates
+18 Ocober 2022
 
 Mosis: No updates
 
@@ -120,6 +85,7 @@ Mila: No updates
 
 Faith: No updates
 
+19 October 2022
 Mosis: No updates
 
 Karabo: No updates
@@ -130,6 +96,7 @@ Mila: No updates
 
 Faith: No updates
 
+20 Ocober 2022
 Mosis: No updates
 
 Karabo: No updates
@@ -139,10 +106,43 @@ Mandilake: no updates
 Mila: No updates
 
 Faith: No updates
+
+21 October 2022
+Mosis: No updates
+
+Karabo: No updates
+
+Mandilake: no updates
+
+Mila: No updates
+
+Faith: No updates
+
 
 
 # **Sprint backlog**
 
+
+
 # **sprint retrospective**
+
+apologies : none 
+
+Attendees:
+
+Karabo
+
+Mosis
+
+Mandilakhe
+
+Mila
+
+Faith
+
+The last sprint was a rough  one , but we hope to try better in the next one. The team needs to make more commits and updating the readme if necessary.One of the problem we faced was to set up the project now ,because we no longer push to the main and our commits do not reflect.We can do better than we currently are.
+
+
+
 
 # **sprint review**
