@@ -151,6 +151,17 @@ Faith
 
 For this sprint we need to focus on clearing the backlog and implementing as many user stories as we can.so that we can be ready for the polish in the next sprint.
 
+The user must be able to block a friend
+
+The user must be able to reset password
+
+The user must be able to  delete message/comment
+
+The user must be able to block mute stories
+
+The user must be able to repost a post
+
+Being able to block a friend has a high priority . and the user stories mentioned in the sprint are also a high priority.
  
 
 # **sprint retrospective**
