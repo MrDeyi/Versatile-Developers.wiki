@@ -16,3 +16,13 @@
 **Deployment Diagram**
 
 ![image](https://user-images.githubusercontent.com/48403092/194939258-61c55a7d-e37a-413c-a249-187c12895202.png)
+
+**Deployment Diagram**
+
+![image](https://user-images.githubusercontent.com/48403092/194939258-61c55a7d-e37a-413c-a249-187c12895202.png)
+
+**Component Diagram**
+
+![image](https://user-images.githubusercontent.com/48403092/194940902-388f6407-b2cd-441d-841d-1b69383b147c.png)
+
+
