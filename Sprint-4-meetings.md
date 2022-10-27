@@ -190,3 +190,21 @@ The last sprint was a rough  one , but we hope to try better in the next one. Th
 
 
 # **sprint review**
+
+Date: 15/10/2022
+
+apologies : none
+
+Attendees:
+
+Karabo
+
+Mosis
+
+Mandilakhe
+
+Mila
+
+Faith
+
+Umar(client)
