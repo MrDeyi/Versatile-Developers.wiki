@@ -79,27 +79,27 @@ Mandilake: no updates
 
 Mila: started working on the architecture for the sprint
 
-Faith: No updates
+Faith: checked the diagrams fro this sprint and missing parts
 
 
 **18 October 2022**
 
-Mosis: No updates
+Mosis: started the join a group user story
 
 Karabo: started working on the delete events user story
 
-Mandilake: no updates
+Mandilake: looked at the user stories in the backlog a
 
 Mila: compiled the test driven development documetation
 
-Faith: No updates
+Faith: looked at the functionalities in all the panels and checked which one we are missing as per the initial plan
 
 
 **19 October 2022**
 
 Mosis: 
 
-Karabo: 
+Karabo: continued to work on the previous user story
 
 Mandilake: no updates
 
@@ -112,32 +112,32 @@ Faith: No updates
 
 Mosis: cleaned the database .
 
-Karabo:
+Karabo: still working on user stories and testing
 
 Mandilake: working on the chats .
 
-Mila: 
+Mila: started with testing
 
-Faith: No updates
+Faith: finished the entire documentation on the meetings we already had
 
 
 **21 October 2022**
 
-Mosis: No updates
+Mosis: worked on the delete funtionality
 
 Karabo:started implementing unfollow functionality
 
 Mandilake: changing UI for the left panel
 
-Mila: No updates
+Mila: worked on fixing the bugs we had when we met with the client.
 
-Faith: 
+Faith: waiting for the other meetings to happen so that the documentation can be done
 
 
 
 # **Sprint backlog**
 
-Date: 15/10/2022
+Date: 18/10/2022
 
 apologies : none
 
@@ -208,3 +208,5 @@ Mila
 Faith
 
 Umar(client)
+
+we met with the client on Monday . For this sprint he was happy with our progress and how the app is coming along.But he was more concerned of our progress thus far. There is a lot of work we still need to do and less time. he is also concerned if we will finish the entire production.  He also recommended we implement the functionalities in the backlog since we decided to go with another user stories for this sprint. He did not give us any user stories to work on except that we continue with all the ones we had.
