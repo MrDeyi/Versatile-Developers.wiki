@@ -30,8 +30,7 @@ Mila
 Faith
 
 
-
-we met with the client on  the  . For this sprint he was happy with our progress and how the app is coming along.He encouraged us to work on more user stories for this sprint, since we are almost coming to an end of our projects. we also need to work on project polish soon
+ For this sprint the client was happy with our progress and how the app is coming along. He encouraged us to work on more user stories for this sprint, since we are almost coming to an end of our projects. we also need to work on project polish soon.
 
 For this sprint we are continuing with the user stories from the previous sprint's backlog.
 
