@@ -23,7 +23,7 @@ Mila
 
 Faith
 
-The client (Umar)
+
 
 
 After our marking we realized we did quite well for the first sprint and we plan on keeping the spirit.The main issue in the previous sprint was tests and we plan to do better for that one .
