@@ -44,9 +44,8 @@ The user must be able to join a group
 
 The user must be able to start a chat
 
-The user must be able to delete created and past events.
+The user must be able to create  events.
 
-users should be able to report inappropriate posts/messages
 
 
 
