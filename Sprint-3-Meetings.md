@@ -169,14 +169,6 @@ we changed the priority of some of the user stories. Due to the amount of time w
 
 # **Sprint Review**
 
-We met with the client to review this sprint. He was happy with the implementation of the user stories for this sprint. He also advised we finish with all these before marking next week. Also he added that we must try to make the software bug-free and the user experience must be good.
-
-He Recommended that we implement the following user stories for the next sprint:
-
--Ability for users to block accounts 
--Users should be able to report inappropriate posts 
--Mute the stories of friends so that they are not visible
-
 Date : 12/10/2022
 
 apologies : none Attendees:
@@ -193,9 +185,21 @@ Faith
 
 The client 
 
+We met with the client to review this sprint. He was happy with the implementation of the user stories for this sprint. He also advised we finish with all these before marking next week. Also he added that we must try to make the software bug-free and the user experience must be good.
+
+He Recommended that we implement the following user stories for the next sprint:
+
+-Ability for users to block accounts 
+
+-Users should be able to report inappropriate posts 
+
+-Mute the stories of friends so that they are not visible
+
+
+
 # **Sprint Retrospective**
 
-So far so good, everyone is working on their user stories and working on time
+
 
 Date : 11/10/2022
 
@@ -212,5 +216,5 @@ Mandilakhe
 Mila
 
 Faith
-
+So far so good, everyone is working on their user stories and working on time.
 so in this meeting we did not discuss much , rather than looking at the time we are left with and the progress of our app . And we realized that we still have a lot to work on for this app to fully function. we plan on trying more user stories for the next sprint for us to cover most parts of the app.One thing we want to do well is to alert each other when we have pushed and push as soon as we are done working on components .And also pull each time we start working to avoid conflicts and non-consistency.
