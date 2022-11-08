@@ -10,7 +10,21 @@
 
 **Date: 07 September**
 
-Apologies – None
+Apologies : none 
+Attendees:
+
+Karabo
+
+Mosis
+
+Mandilakhe
+
+Mila
+
+Faith
+
+The client (Umar)
+
 
 After our marking we realized we did quite well for the first sprint and we plan on keeping the spirit.The main issue in the previous sprint was tests and we plan to do better for that one .
 
@@ -191,7 +205,7 @@ Mila
 
 Faith
 
-The client :+1: 
+The client (Umar)
 
 Time : 12:30 - 13:00
 
